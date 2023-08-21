@@ -3,6 +3,7 @@
 ---
 Plugins
  - [Areas](Kuchulem-Areas)
+ - [Base](Kuchulem-Base)
 
 ---
 Miscellaneous
