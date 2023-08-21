@@ -1,6 +1,6 @@
 
 ```
-Name      Kuchulem_Areas
+Plugin    Kuchulem_Areas
 Version   1.0.0
 File      Kuchulem_Areas.js
 ```
@@ -39,7 +39,7 @@ This plugins requires the following plugins :
 
 > A plugin parameter is an argument that can be set to a plugin in the plugin manager of the editor. The parameters are set only once, when the plugin is included, and can be used all along the execution of the game.
 
-This plugin has a single paramter :
+This plugin has a single parameter :
 
 | Paramters | Type | Description | Example |
 | - | - | - | - |
@@ -50,7 +50,7 @@ This plugin has a single paramter :
 This plugin relies on a data file `Areas.json`. You will have to 
 create it and add it to the `data` directory of your project (where are located the RMMZ JSON data files).
 
-> You can change the name of the data file with the plugin parameter `Data file (dataFile)`. For convenience this
+> You can change the name of the data file with the plugin parameter `Data file (dataFile)`. For convenience this documentation uses the `Areas.json` name.
 
 > If you are not familiar to JSON structure let's have a look to
 > [JSON data structure](../Miscellaneous/JSON-data-structure)
