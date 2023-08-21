@@ -16,7 +16,7 @@ shared accross multiple areas to define a larger _meta area_ with a more complex
 Areas have no particular behaviour but are used in other plugins and provides
 commands to be used in events.
 
-## Usage
+## Include
 
 This plugins provides commands and methods to be used both in the editor or in other plugins.
 
@@ -29,23 +29,39 @@ This plugins requires the following plugins :
 
 ### Add the plugin
 
-1. Copy the `Kuchulem_Areas.js` file in the `js/plugins` directory of your project.
+1. Copy the `Kuchulem_Areas.js` file in the `js/plugins` directory of your
+   project.
 2. Create a `Areas.json` file, more information [here](#data-file)
-3. In the RPG Maker MZ editor, open the plugin manager, double-clic on an empty line and fetch the `Kuchulem_Areas` plugins
+3. In the RPG Maker MZ editor, open the plugin manager, double-clic on an 
+   empty line and fetch the `Kuchulem_Areas` plugins
+
+### Plugin parameters
+
+> A plugin parameter is an argument that can be set to a plugin in the plugin manager of the editor. The parameters are set only once, when the plugin is included, and can be used all along the execution of the game.
+
+This plugin has a single paramter :
+
+| Paramters | Type | Description | Example |
+| - | - | - | - |
+| `Data file` | _string_ | The name of the data fie that holds the areas definition | `"Areas.json"` |
 
 ### Data file
 
 This plugin relies on a data file `Areas.json`. You will have to 
 create it and add it to the `data` directory of your project (where are located the RMMZ JSON data files).
 
-#### Structure
+> You can change the name of the data file with the plugin parameter `Data file (dataFile)`. For convenience this
+
+> If you are not familiar to JSON structure let's have a look to
+> [JSON data structure](../Miscellaneous/JSON-data-structure)
+
 
 That data file contains a list (array) of objects representing a room 
 definition.
 
-```json
+```js
 [ // starts the list
-    {  // starts definition of room with ID 1
+    {  // starts definition of area with ID 1
         "id": 1, 
         "mapId": 9, 
         "name": "Corridor", 
@@ -53,78 +69,8 @@ definition.
         "y": 0, 
         "width": 15, 
         "height": 6
-    }, // ends definition starts room with ID 1
-    ...
-] // ends the list
-```
-
-#### About JSON data structure
-
-> If you are already familiar to JSON structure let's jump to
-> [Data file structure](#data-file-structure)
-
-The present data file is an __array__ JSON file, it starts with `[` and ends 
-with `]`. In JSON format this means it contains an array. Each element is 
-separated by a coma (`,`). ie:
-
-```
-[ element1, element2, element3, ... ]
-```
-
-> A JSON file may also be an __object__ JSON file, meaning it contains a single
-> object (see below for information about JSON objects)
-
-Each element for this data file is an object definition. It starts with `{`
-and ends with `}`. Its is also composed of key / value pairs in the form
-`"key": "value"` separated with a coma (`,`). An `object` is the description 
-of an a real life (or in-game) structure with properties (`keys`) and 
-associated values (`values`). ie:
-
-```json
-{
-    "key1": "value1",
-    "key2": "value2",
-    ...
-}
-```
-
-The value can be a string delimited by `"` (ie: `"some string value"`), a number
-without delimiter (`0`, `3.14`), an array delimited bu `[` and `]` yr an object
-delimited by `{` and `}`.
-
-#### Data file structure
-
-The `Areas.json` data file is an array of area definition objects. ie :
-
-```json
-[ // starts the list
-    {  // starts definition of room with ID 1
-        "id": 1, 
-        "mapId": 9, 
-        "name": "Corridor", 
-        "x": 0, 
-        "y": 0, 
-        "width": 15, 
-        "height": 6
-    }, // ends definition starts room with ID 1
-    {  // starts definition of room with ID 1
-        "id": 2, 
-        "mapId": 9, 
-        "name": "Corridor", 
-        "x": 10, 
-        "y": 6, 
-        "width": 5, 
-        "height": 8
-    }, // ends definition starts room with ID 2
-    {  // starts definition of room with ID 1
-        "id": 3, 
-        "mapId": 9, 
-        "name": "ThroneRoom", 
-        "x": 0, 
-        "y": 6, 
-        "width": 6, 
-        "height": 8
-    } // ends definition starts room with ID 3
+    }, // ends definition of area with ID 1
+    // other areas goes there
 ] // ends the list
 ```
 
@@ -151,6 +97,8 @@ The `Areas.json` data file is an array of area definition objects. ie :
  > The methods to retrieve areas from name or where the player is located will
  > always return a list of areas sharing the same name (even if the list
  > contains a single area). 
+
+## Usage
 
 ### Commands
 
