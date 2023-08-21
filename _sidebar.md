@@ -2,8 +2,8 @@
 
 ---
 Plugins
- - [Areas](Plugins/Kuchulem-Areas.md)
+ - [Areas](Plugins/Kuchulem-Areas)
 
 ---
 Miscellaneous
- - [JSON data structure](Miscellaneous/JSON-data-structure.md)
+ - [JSON data structure](Miscellaneous/JSON-data-structure)
