@@ -103,33 +103,21 @@ It manipulates the time of the game.
 | - | - | - | - | - |
 | `time()` | _[Time](#kuchulemgametimetime-prototype)_ | - | Gets the time of the day (in-game), using the [Minutes display span](#plugin-parameters) parameter. | `const time = $gameClock.time();` |
 | `realTime()` | _[Time](#kuchulemgametimetime-prototype)_ | - | Gets the time of the day (in-game) without using the [Minutes display span](#plugin-parameters) parameter. | `const realTime = $gameClock.realTime();` |
-| `setMinutes(minutes)` | _void_ | `minutes` (_Number_) | Sets the minutes part of time of the day. | `$gameClock.setMinutes(30);` |
-| `setHours(hours)` | _void_ | `hours` (_Number_) | Sets the hours part of time of the day. | `$gameClock.setHours(21);` |
-| `setDays(days)` | _void_ | `days` (_Number_) | Sets the days part of time of the day. | `$gameClock.setDays(5);` |
-| `setFramesPerMinute(nbFrames)` | _void_ | `nbFrames` (_Number_) | Sets the number of frames per minutes of the clock. | `$gameClock.setFramesPerMinute(5);` |
-| `setDisplaySpan(displaySpan)` | _void_ | `displaySpan` (_Number_) | Sets the minutes span for . | `const realTime = $gameClock.realTime();` |
-| `setDays(days)` | _void_ | `days` (_Number_) | Sets the days part of time of the day. | `const realTime = $gameClock.realTime();` |
+| `setMinutes(minutes)` | _void_ | `minutes` (_Number_) | Sets the minutes part of time of the date. | `$gameClock.setMinutes(30);` |
+| `setHours(hours)` | _void_ | `hours` (_Number_) | Sets the hours part of time of the date. | `$gameClock.setHours(21);` |
+| `setDays(days)` | _void_ | `days` (_Number_) | Sets the days part of time of the date. | `$gameClock.setDays(5);` |
 
 #### $gameClock Game objects
 
-This plugin provides a ``
+This plugin provides a `$gameClock` game object that implements the `Kuchulem.GameTime.Clock` class.
 
 > A game object in RMMZ is a constant variable that contains an object with
 > properties and methods to be called in plugins or scripts.
 
-##### $gameObject extensions
+#### Clock sprite
 
-The GameTime plugin adds some methods to the `Game_Proto` prototype to 
-retrieve the areas.
+With the plugin a `Sprite_Clock` is provided to display the day, hours and minutes of the date.
 
-> `$gameObject` is a game object from RPG Maker MZ core engine. It represents...
+It is displayed on the bottom left part of the screen when on a map.
 
-| Method | Return Type | Arguments | Description | Example |
-| - | - | - | - | - |
-| `area(areaId)` | _[Kuchulem.Areas.Area](#kuchulemareasarea-class)_ | `areaId` (_Number_) | Gets the area from the map that have the `areaId` ID. | `const area = $gameMap.area(4);` |
-
-#### Examples
-
-```js
-
-```
+The `Minutes display span (displaySpan)` parameter will define how minutes are displayed on that clock. If the parameter is set to `1`, every minute will be displayed (`8:00`, `8:01`, `8:02`, `8:03`). If set to any other value it will display only the minutes that are divisable by that value (for `13` : `8:00`,`8:13`,`8:26`,`8:39`,`8:52`). If the value is `0` or bellow, the value `1` will be used.
