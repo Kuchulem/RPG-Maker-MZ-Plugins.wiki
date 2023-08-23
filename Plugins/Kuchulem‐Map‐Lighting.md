@@ -146,8 +146,8 @@ It has the following properties :
 | `mapId` | _Number_ | The ID of the map this MapLighting is defined for.  | `"mapId": 3` |
 | `playerLight` | _[LightDrop](#lightdrop)_ | The light configuration aroud the player to simulate a torch or a lighting device.  | `"playerLight": {...}` |
 | `playerSight` | _Number_ | The sight of vision of the player. Creates a circle around the player where the map is enlighted.   | `"playerSight": 6` |
-| `global` | _[LightStep](#lightstep)[]_ | The list of [LightSteps](#lightstep) that define the global lighting of the map | `"global": [{...}, {...}, ...]` |
-| `areas` | _[AreaLighting](#arealighting)[]_ | The list of [AreaLightings](#arealighting) that define the lighting of an area of the map | `"areas": [{...}, {...}, ...]` |
+| `global` | _[LightStep](#lightstep)[]_ | The list of [LightSteps](#lightstep) that defines the global lighting of the map | `"global": [{...}, {...}, ...]` |
+| `areas` | _[AreaLighting](#arealighting)[]_ | The list of [AreaLightings](#arealighting) that defines the lighting of an area of the map | `"areas": [{...}, {...}, ...]` |
 | `lightSources` | _[LightDrop](#lightdrop)[]_ | The list of [LightDrops](#lightdrop) that are scattered aroud the map and enlightens it. | `"lightSources": [{...}, {...}, ...]` |
 | `highlights` | _[LightDrop](#lightdrop)[]_ | The list of [LightDrops](#lightdrop) that are scattered aroud the map and drop colored lights. | `"areas": [{...}, {...}, ...]` |
 
@@ -252,9 +252,9 @@ graph TD;
 
 ### Global lighting and Area lighting
 
-Global lighting is le whole map lighting cycle. Everywhere on the map where no area lightinh is defined this is the global lighting that will apply.
+Global lighting defines whole map lighting cycle. Everywhere on the map where no area lighting is defined this is the global lighting that will apply.
 
-It is defined by the `global` property of a [MapLighting](#maplighting) entry of the [data file](#data-file). Consider it as the default lightiing of the map.
+It is defined by the `global` property of a [MapLighting](#maplighting) entry of the [data file](#data-file). Consider it as the default lighting of the map.
 
 Areas lighting works as global lighting but restricted to an area defined throught the [Kuchulem Area](Kuchulem-Area) plugin. Only the tiles, event and players present in the area perimeter will receive this lighting.
 
