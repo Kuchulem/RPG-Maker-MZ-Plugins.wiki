@@ -7,7 +7,7 @@ Plugins
  - [Base](Kuchulem-Base)
  - [Events](Kuchulem-Events)
  - [Game time](Kuchulem-Game-Time)
- - [Map lighting](Kuchulem‐Map‐Lighting)
+ - [Map lighting](Kuchulem-Map-Lighting)
 
 ---
 Miscellaneous
