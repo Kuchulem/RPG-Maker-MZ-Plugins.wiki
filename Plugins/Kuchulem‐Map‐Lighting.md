@@ -20,12 +20,10 @@ Lighting includes :
 It relies on a database JSON file to be included in the `data` folder of your 
 game.
 
-With the data file makers will define for each area a global lightin and areas 
-lighting accordingly to in-game time and some light sources, highligts (colored 
-lights) and player light (like provided by the player as if carrying a torch or 
-lamp) that will be activated from switches.
-
-[Usages]
+With the data file, makers will define for each area a global lighting and 
+areas lighting accordingly to in-game time and some light sources, highligts
+ (colored lights) and player light (like provided by the player as if carrying
+a torch or lamp) that will be activated from switches.
 
 ## Include
 
@@ -34,11 +32,11 @@ This plugins provides commands and methods to be used both in the editor or in o
 ### Dependencies
 
 This plugins requires the following plugins :
-- [Kuchulem_Base]
-- [Kuchulem_ArrayExtensions]
-- [Kuchulem_Events]
-- [Kuchulem_Areas]
-- [Kuchulem_GameTime]
+ - [Base](Kuchulem-Base)
+ - [Array extensions](Kuchulem-Array-Extensions)
+ - [Events](Kuchulem-Events)
+ - [Areas](Kuchulem-Areas)
+ - [Game time](Kuchulem-Game-Time)
 
 ### Add the plugin
 

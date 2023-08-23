@@ -20,7 +20,7 @@ This plugins provides methods to be used in other plugins.
 ### Dependencies
 
 This plugins requires the following plugins :
-- [Kuchulem_Base]
+ - [Base](Kuchulem-Base)
 
 ### Add the plugin
 

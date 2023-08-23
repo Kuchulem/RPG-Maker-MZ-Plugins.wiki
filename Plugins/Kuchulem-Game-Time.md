@@ -16,9 +16,9 @@ You will use it throught commands in the editor and througt the game object in s
 ### Dependencies
 
 This plugins requires the following plugins :
-- [Kuchulem_Base]
-- [Kuchulem_ArrayExtensions]
-- [Kuchulem_Events]
+ - [Base](Kuchulem-Base)
+ - [Array extensions](Kuchulem-Array-Extensions)
+ - [Events](Kuchulem-Events)
 
 ### Add the plugin
 

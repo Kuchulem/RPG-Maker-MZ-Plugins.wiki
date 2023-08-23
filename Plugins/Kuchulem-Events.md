@@ -22,8 +22,8 @@ This plugins provides methods to be used both in other plugins.
 ### Dependencies
 
 This plugins requires the following plugins :
-- [Kuchulem_Base]
-- [Kuchulem_ArrayExtensions]
+ - [Base](Kuchulem-Base)
+ - [Array extensions](Kuchulem-Array-Extensions)
 
 ### Add the plugin
 
