@@ -8,17 +8,21 @@ File      Kuchulem_MapLighting.js
 This plugins provides mechanics to setup lighting in a map.
 
 Lighting includes :
- - global lighting : the light to apply to the whole map
- - player lighting : a light source that follows the player and is enabled or 
-   disabled from a switch
- - player sight : circle around the player where opacity is modified to
-   simulate night vision
- - areas lighting : map areas can have their own lighting
- - light sources : sources of light that lighten a dark area
- - highlights : lighting that displays a bright colored light
+ - [global lighting](#global-lighting-and-area-lighting) : the light to apply 
+ to the whole map. Evolves with the time passing.
+ - [areas lighting](#global-lighting-and-area-lighting) : map areas can have 
+ their own lighting. Evolves with the time passing.
+ - [light sources](#light-sources-and-highlights) : sources of light that 
+ lighten a dark area and can be toggled with a switch.
+ - [highlights](#light-sources-and-highlights) : lighting that displays a
+ bright colored light that can be toggled with a switch.
+ - [player sight](#player-sight-and-player-light) : circle around the player 
+ where opacity is modified to simulate night vision
+ - [player light](#player-sight-and-player-light) : a light source that follows
+ the player and is enabled or disabled from a switch
 
-It relies on a database JSON file to be included in the `data` folder of your 
-game.
+Those lightings relies on a database JSON file to be included in the `data` 
+folder of your game.
 
 With the data file, makers will define for each area a global lighting and 
 areas lighting accordingly to in-game time and some light sources, highligts
