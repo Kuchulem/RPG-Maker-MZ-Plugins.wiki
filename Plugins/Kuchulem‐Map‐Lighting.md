@@ -241,7 +241,7 @@ Light steps cycle day to day the global (or area) light color will evolve from o
 
 ie :
 ```mermaid
-graph LR;
+graph TD;
     A[Time: 5:00 - Color: 5, 0, 20, 0.4] --> B[Time : 6:30 - color: Color: 168, 168, 50, 0.3];
     B --> C[Time : 8:30 - color: 255, 255, 255, 0];
     C --> D[Time : 19:00 - color: 255, 255, 255, 0];
