@@ -247,7 +247,7 @@ graph TD;
     C --> D[Time : 19:00 - color: 255, 255, 255, 0];
     D --> E[Time: 20:30 - Color 168, 50, 168, 0.3];
     E --> F[Time: 22:00 - Color 5, 0, 20, 0.4];
-    F --> A;
+    F -- Day + 1 --> A;
 ```
 
 ### Global lighting and Area lighting
