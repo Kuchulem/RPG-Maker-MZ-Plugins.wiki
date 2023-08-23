@@ -252,7 +252,7 @@ graph TD;
 
 ### Global lighting and Area lighting
 
-Global lighting defines whole map lighting cycle. Everywhere on the map where no area lighting is defined this is the global lighting that will apply.
+Global lighting defines the whole map lighting cycle. Everywhere on the map where no area lighting is defined this is the global lighting that will apply.
 
 It is defined by the `global` property of a [MapLighting](#maplighting) entry of the [data file](#data-file). Consider it as the default lighting of the map.
 
