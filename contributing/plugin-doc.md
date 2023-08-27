@@ -20,9 +20,8 @@ This plugins provides commands and methods to be used both in the editor or in o
 ### Dependencies
 
 This plugins requires the following plugins :
-- [Kuchulem_Base]
-- [Kuchulem_ArrayExtensions]
-- [Kuchulem_Events]
+ - [Base](Kuchulem-Base)
+ - [Array extensions](Kuchulem-Array-Extensions)
 
 ### Add the plugin
 

@@ -24,8 +24,8 @@ This plugins provides commands and methods to be used both in the editor or in o
 ### Dependencies
 
 This plugins requires the following plugins :
-- [Kuchulem_Base]
-- [Kuchulem_ArrayExtensions]
+- [Base](Kuchulem-Base)
+- [Array Extensions](Kuchulem-Array-Extensions)
 
 ### Add the plugin
 

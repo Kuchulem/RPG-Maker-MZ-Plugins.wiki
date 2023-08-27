@@ -23,7 +23,7 @@ This plugins provides commands and methods to be used both in the editor or in o
 ### Dependencies
 
 This plugins requires the following plugins :
- - [Areas](Kuchulem-Areas)
+ - [Base](Kuchulem-Base)
  - [Array extensions](Kuchulem-Array-Extensions)
 
 ### Add the plugin
