@@ -70,8 +70,8 @@ The `$eventsPublisher` object has three methods to manipulates events :
 
 | Method | Return Type | Arguments | Description | Exemple |
 | - | - | - | - | - |
-| `on(event, publisherClass, callback)` | _void_ | `event` (_String_), `publisherClass` (_prototype_), `callback` (_Function_) | Registers a `callback` function to an `event` triggerd by a `publisherClass` instance. | `$eventsPublisher.on("beforeUpdate", Game_Map, onMapRefreshCallback);` |
-| `off(event, publisherClass, callback)` | _void_ | `event` (_String_), `publisherClass` (_prototype_), `callback` (_Function_) | Unregisters a `callback` function from an `event` triggerd by a `publisherClass` instance. | `$eventsPublisher.off("beforeUpdate", Game_Map, onMapRefreshCallback);` |
+| `on(event, publicher, callback)` | _void_ | `event` (_String_), `publicher` (_prototype_), `callback` (_Function_) | Registers a `callback` function to an `event` triggerd by a `publicher` instance. | `$eventsPublisher.on("beforeUpdate", Game_Map, onMapRefreshCallback);` |
+| `off(event, publicher, callback)` | _void_ | `event` (_String_), `publicher` (_prototype_), `callback` (_Function_) | Unregisters a `callback` function from an `event` triggerd by a `publicher` instance. | `$eventsPublisher.off("beforeUpdate", Game_Map, onMapRefreshCallback);` |
 | `publish(event, publisher)` | _void_ | `event` (_String_), `publisher` (_any_), `callback` (_Function_) | Publishes an `event` for a `publisher`. All callbacks registered for that event and the prototype of the publisher will be called. | `$eventsPublisher.publish("beforeUpdate", $gameMap);` |
 
 #### Examples
