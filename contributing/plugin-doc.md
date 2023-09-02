@@ -129,7 +129,7 @@ retrieve the areas.
 
 | Method | Return Type | Arguments | Description | Example |
 | - | - | - | - | - |
-| `area(areaId)` | _[Kuchulem.Areas.Area](#kuchulemareasarea-class)_ | `areaId` (_Number_) | Gets the area from the map that have the `areaId` ID. | `const area = $gameMap.area(4);` |
+| `area(areaId)` | _[Kuchulem_Areas_Area](#kuchulemareasarea-class)_ | `areaId` (_Number_) | Gets the area from the map that have the `areaId` ID. | `const area = $gameMap.area(4);` |
 
 #### Examples
 

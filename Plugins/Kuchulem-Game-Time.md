@@ -65,7 +65,7 @@ This plugin does not use a data file.
 
 ### Scripting
 
-#### `Kuchulem.GameTime.Time` prototype
+#### `Kuchulem_GameTime_Time` prototype
 
 This prototype represents a time (hours and minutes)
 
@@ -82,7 +82,7 @@ This prototype represents a time (hours and minutes)
 | - | - | - | - | - |
 | `toMinutes()` | _Number_ | - | Converts the time to a number of minutes. | `const minutes = time.toMinutes();` |
 
-#### `Kuchulem.GameTime.Clock` prototype
+#### `Kuchulem_GameTime_Clock` prototype
 
 This prototype represents the game clock (days, hours and minutes) of the game.
 It manipulates the time of the game.
@@ -109,7 +109,7 @@ It manipulates the time of the game.
 
 #### $gameClock Game objects
 
-This plugin provides a `$gameClock` game object that implements the `Kuchulem.GameTime.Clock` class.
+This plugin provides a `$gameClock` game object that implements the `Kuchulem_GameTime_Clock` class.
 
 > A game object in RMMZ is a constant variable that contains an object with
 > properties and methods to be called in plugins or scripts.

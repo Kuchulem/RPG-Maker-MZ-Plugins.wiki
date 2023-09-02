@@ -108,7 +108,7 @@ There is no command for this plugin.
 This plugin is designed for scripting other plugins. It provides some classes 
 and extends the `Game_Map` prototype.
 
-#### `Kuchulem.Areas.Area` class
+#### `Kuchulem_Areas_Area` class
 
 This class reprsents an area as described in the data file.
 
@@ -149,10 +149,10 @@ areas.
 
 | Method | Return Type | Arguments | Description | Example |
 | - | - | - | - | - |
-| `area(areaId)` | _[Kuchulem.Areas.Area](#kuchulemareasarea-class)_ | `areaId` (_Number_) | Gets the area from the map that have the `areaId` ID. | `const area = $gameMap.area(4);` |
-| `namedAreas(areaName)` | _[Kuchulem.Areas.Area](#kuchulemareasarea-class)[]_ | `areaName` (_String_) | Gets the areas from the map that share the name `areaName` | `const areas = $gameMap.namedAreas("WeaponsStorage");` |
-| `playerAreas()` | _[Kuchulem.Areas.Area](#kuchulemareasarea-class)[]_ | - | Gets the area where the player is located and returns all areas that share the same name. | `const areas = $gameMap.playerAreas();` |
-| `areas()` | _[Kuchulem.Areas.Area](#kuchulemareasarea-class)[]_ | - | Gets all the areas of the map | `const areas = $gameMap.areas();`
+| `area(areaId)` | _[Kuchulem_Areas_Area](#kuchulemareasarea-class)_ | `areaId` (_Number_) | Gets the area from the map that have the `areaId` ID. | `const area = $gameMap.area(4);` |
+| `namedAreas(areaName)` | _[Kuchulem_Areas_Area](#kuchulemareasarea-class)[]_ | `areaName` (_String_) | Gets the areas from the map that share the name `areaName` | `const areas = $gameMap.namedAreas("WeaponsStorage");` |
+| `playerAreas()` | _[Kuchulem_Areas_Area](#kuchulemareasarea-class)[]_ | - | Gets the area where the player is located and returns all areas that share the same name. | `const areas = $gameMap.playerAreas();` |
+| `areas()` | _[Kuchulem_Areas_Area](#kuchulemareasarea-class)[]_ | - | Gets all the areas of the map | `const areas = $gameMap.areas();`
 
 #### Examples
 
@@ -161,7 +161,7 @@ areas.
 function isPlayerInCorridor() {
     // We get all the areas with the name corridor
     const corridors = $gameMap.namedAreas("Corridor");
-    // the corridors variable is an array of Kuchulem.Areas.Area
+    // the corridors variable is an array of Kuchulem_Areas_Area
 
     // if no area named corridor treat the error as you wish
     if (corridors.length === 0) {
