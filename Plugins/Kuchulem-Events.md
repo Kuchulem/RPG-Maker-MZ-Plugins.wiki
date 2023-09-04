@@ -148,6 +148,6 @@ Sprite_QuestCompleted.prototype.destroy = function() {
    $eventsPublisher.off("questCompleted", Quest, this.onQuestComplete);
 }
 
-// ... everthing needed to display the sprite
+// ... everything needed to display the sprite
 
 ```

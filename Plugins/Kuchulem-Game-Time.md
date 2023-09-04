@@ -69,6 +69,11 @@ This plugin does not use a data file.
 
 This prototype represents a time (hours and minutes)
 
+```js
+// Creates time for 23:45
+const time = new Kuchulem_GameTime_Time(23, 45);
+```
+
 ##### Properties
 
 | Property | Type | Description | Readonly |

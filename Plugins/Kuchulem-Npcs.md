@@ -64,7 +64,7 @@ definition.
 
 ```js
 [ // starts the list
-    {  // starts definition of DATA with ID 1
+    {  // starts definition of NPC with ID 1
         "id": 1,
         "firstName": "Alice",
         "lastName": "Liddell",
@@ -80,12 +80,12 @@ definition.
             "intelligence": 16,
             "wisdom": 12
         }
-    }, // ends definition of DATA with ID 1
-    // other DATA goes there
+    }, // ends definition of NPC with ID 1
+    // other NPC goes there
 ] // ends the list
 ```
 
- The DATA definition objects have the following properties :
+ The NPC definition objects have the following properties :
 
 | Property | Type | Description | Exemple values |
 | - | - | - | - |
@@ -96,12 +96,13 @@ definition.
 | `characterIndex` | _String_ | The index in the sprite to use to define the appearance of your NPC in the map.  | `1` |
 | `faceName` | _String_ | The name of the sprite to use to define the face of your NPC (ie: for conversations).  | `"Faces01"` |
 | `faceIndex` | _String_ | The index in the sprite to use to define the face of your NPC (ie: for conversations).  | `1` |
-| `caracteristics` | _Object_ | An object with properties of your choice to define your NPC. This will be used only by yoçur own code. | `{ "forceAffinity": 80, ... }` |
+| `caracteristics` | _Object_ | An object with properties of your choice to define your NPC. This will be used only by your own code. | `{ "forceAffinity": 80, ... }` |
+
 ## Usage
 
-This plugin is used to define NPCs and associate game events to them. The data
-file provides the definition and the [defineNpcEvent](#commands) command
-associates the NPC to an event.
+This plugin is used to define NPCs and attach game events to them. The data
+file provides the definition and the [Define NPC (defineNpc)](#commands) 
+command associates the NPC to an event.
 
 An event associated to an NPC see its appearance on the map fits the NPC for
 all of its pages, __exept__ for the first one.
@@ -118,11 +119,13 @@ their commands.
 
 | Command | Arguments | Description |
 | - | - | - |
-| `defineNpcEvent` | `NPC ID (npcId)` (_Number_), `Event ID (eventId)` (_Number_) | Associates an NPC and an event |
+| `Define NPC (defineNpc)` | `NPC ID (npcId)` (_Number_) | Associates an NPC to the current event |
+| `Define Npc Event (defineNpcEvent)` | `NPC ID (npcId)` (_Number_), `Event ID (eventId)` (_Number_) | Associates an NPC the event with ID `Event ID (eventId)` |
+| `Change NPC appearence (changeNpcAppearence)` | `NPC ID (npcId)` (_Number_), `Character sprite name (characterName)` (_String_), `Character Index (characterIndex)` (_Number_), `Face sprite name (faceName)` (_String_), `Face Index (faceIndex)` (_Number_) | Changes the NPC with ID `NPC ID (npcId)` apearence. |
 
 ### Scripting
 
-By default this plugins only provides an image change for events according to 
+By default this plugin only provides an image change for events according to 
 NPCs they are associated to.
 
 But this means that if you change an NPC's appearance (`characterName` and/or

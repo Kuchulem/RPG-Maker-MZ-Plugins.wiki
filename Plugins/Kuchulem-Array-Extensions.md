@@ -68,14 +68,7 @@ Serveral mathods are added to the `Array` prototype.
 > and you should check if in your code base or libs and plugins you add to your
 > project there is no risk of overlapping.
 
-#### Game objects
-
-This plugin does not provide any game object
-
-> A game object in RMMZ is a constant variable that contains an object with
-> properties and methods to be called in plugins or scripts.
-
-##### Array extensions
+#### Array extensions
 
 The PluginName plugin adds some methods to the `Array` prototype to simplify
 some recuring actions.
@@ -85,7 +78,7 @@ some recuring actions.
 
 | Method | Return Type | Arguments | Description | Example |
 | - | - | - | - | - |
-| `any([predicate[, _thisArg]])` | _boolean_ | `predicate` (_Function_, optional), `_thisArg` (_any_, optional) | Checks if the array contains any element, returns true if there are elements. If `predicate` is defined it checks if any element of the array matches the predicate. If defined the `_thisArg` is used as the `this` statement of the predicate. | `[1, 4, 9].any(num => num <= 4); // returns true` |
+| `any([predicate[, _thisArg]])` | _boolean_ | `predicate` (_Function_, optional), `_thisArg` (_any_, optional) | Checks if the array contains any element, returns true if there are elements. If `predicate` is defined it checks if any element of the array matches the predicate. If defined the `_thisArg` is used as the `this` statement of the predicate. If used without predicate, will return true if the array contains any element. | `[1, 4, 9].any(num => num <= 4); // returns true` |
 | `first([predicate[, _thisArg]])` | _any_ | `predicate` (_Function_, optional), `_thisArg` (_any_, optional) | Returns the first element of the array, or null if array is empty. If `predicate` is defined it returns the first element of the array that matches the predicate, or null if no element matches. If defined the `_thisArg` is used as the `this` statement of the predicate. | `[1, 4, 9].first(num => num <= 4); // returns 1` |
 | `last([predicate[, _thisArg]])` | _any_ | `last` (_Function_, optional), `_thisArg` (_any_, optional) | Returns the last element of the array, or null if array is empty. If `predicate` is defined it returns the last element of the array that matches the predicate, or null if no element matches. If defined the `_thisArg` is used as the `this` statement of the predicate. | `[1, 4, 9].last(num => num <= 4); // returns 4` |
 

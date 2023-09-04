@@ -14,7 +14,7 @@ It is used exclusively for plugins scripting
 
 ## Include
 
-This plugins provides methods to be used both in other plugins.
+This plugins provides methods to be used in other plugins.
 
 ### Dependencies
 

@@ -50,192 +50,120 @@ This plugins requires the following plugins :
 3. In the RPG Maker MZ editor, open the plugin manager, double-clic on an 
    empty line and fetch the `Kuchulem_MapLighting` plugins
 
+### Plugin structures
+
+> In RPG Maker MZ data structures can be defined with the keyword `struct`. 
+> They can be used in plugin parameters and plugin commands.
+
+This plugin relies on a variety of structures to define the [plugin parameters](#plugin-parameters) or as parameters of the [commands](#commands).
+
+#### `time` structure
+
+The time structure (`struct<time>`) defines a specific time in the day, it is
+usually mapped to a
+[Kuchulem_GameTime_Time](Kuchulem-Game-Time#kuchulem_gametime_time-prototype)
+prototype.
+
+| Parameters | Type | attributes | Description |
+| - | - | - | - |
+| `Hours (hours)` | _number_ | _min value_: `0`, _max value_: `23` | The hours part of the time |
+| `Minutes (minutes)` | _number_ | _min value_: `0`, _max value_: `59` | The minutes part of the time |
+
+#### `color` structure
+
+The color structure (`struct<color>`) defines a color, mostly for light.
+
+The colors in this plugins are defined in RGBA (Red, Green, Blue and Alpha).
+
+| Parameters | Type | attributes | Description |
+| - | - | - | - |
+| `Red (red)` | _number_ | _min value_: `0`, _max value_: `255` | The amount of red in the color |
+| `Green (green)` | _number_ | _min value_: `0`, _max value_: `255` | The amount of green in the color |
+| `Blue (blue)` | _number_ | _min value_: `0`, _max value_: `255` | The amount of blue in the color |
+| `Alpha (alpha)` | _number_ | _min value_: `0`, _max value_: `1`, _decimals_: `2` | The opacity of the color |
+
+#### `lightingStep` structure
+
+The lightingStep structure (`struct<lightingStep>`) defines a lighting step in 
+the map global lighting.
+
+A lighting step represents the light color at a specific time in the day. By
+setting multiple light steps in a map, it is possible to define a day/night
+cycle for example.
+
+| Parameters | Type | attributes | Description |
+| - | - | - | - |
+| `Time (time)` | _[struct&lt;time&gt;](#time-structure)_ | - | The specific time for this step |
+| `Color (color)` | _[struct&lt;color&gt;](#color-structure)_ | - | The color of the ambiant light at the defined time. |
+
+#### `playerSight` structure
+
+The playerSight structure (`struct<playerSight>`) defines the radius and brightness of the player sight when the ambiant light is dark.
+
+When the current light is opaque, the sight will crop a lighter circle to
+that can be seen throught to reveal a small portion of the map.
+
+| Parameters | Type | attributes | Description |
+| - | - | - | - |
+| `Radius (radius)` | _number_ | _min value_: `0` | The max distance the player can see in darkness.  |
+| `Brightness (brightness)` | _number_ | _min value_: `0`, _max value_: `1`, _decimals_: `2` | How much the map around the player will be revealed.  |
+
+#### `lightSource` structure
+
+The lightSource structure (`struct<lightSource>`) defines an area where light have an impact on the map global lighting.
+
+A light source can be a rectangle with sharp borders or a circle with gradient, the center being the lighter.
+
+The light source will brighten the map on its position and apply a colored
+light. It will be used to define light from streetlamps , candles, fireplaces,
+etc.
+
+A light source is activated or deactivated by a game switch.
+
+| Parameters | Type | attributes | Description |
+| - | - | - | - |
+| `Name (name)` | _string_ | _optional_ | The name of the light source. |
+| `Shape (shape)` | _combo (cricle, rectangle)_ | - | The shape of the light drawn |
+| `Width or radius (width)` | _number_ | - | The width of the light source if it is a rectangle, its radius otherwise. |
+| `Height (height)` | _number_ | - | The height of the light source if it is a rectangle. Not used for a circle. |
+| `Brightness (brightness)` | _number_ | _min value_: `0`, _max value_: `1`, _decimals_: `2` | How much the map around the light will be revealed.  |
+| `Highlight color (highlightColor)` | _[struct&lt;color&gt;](#color-structure)_ | - | The color of the light dropped by the light source. |
+| `Switch (switch)` | _switch_ | - | The switch that activates or deactivates the light source. |
+
 ### Plugin parameters
 
 > A plugin parameter is an argument that can be set to a plugin in the plugin 
 > manager of the editor. The parameters are set only once, when the plugin is 
 > included, and can be used all along the execution of the game.
 
-This plugin has a single parameter :
+This plugin has four parameters :
 
-| Parameters | Type | Description | Example |
-| - | - | - | - |
-| `Data file` | _string_ | The name of the data fie that holds the areas definition | `"MapsLighting.json"` |
+| Parameters | Type | Description |
+| - | - | - |
+| `Default global lighting (defaultLighting)` | _[struct&lt;lightingStep&gt;](#lightingstep-structure)[]_ | The list of [lightingSteps](#lightingstep-structure) that defines the global lighting. Can define a day/night cycle for example. See [Global lighting](#global-lighting) for more information. |
+| `Default player sight (defaultPlayerSight)` | _[struct&lt;playerSight&gt;](#playerSight-structure)[]_ | The [playerSight](#playersight-structure) to be used by default in every map. Each map can also define a specific player sight. See [Player sight and player light](#player-sight-and-player-light) for more information. |
+| `Player lights (playerLights)` | _[struct&lt;lightSource&gt;](#lightsource-structure)[]_ | Defines the list of [lightSources](#lightSource-structure) to be used as player lights. Thos lights will follow the player when activated. See [Player sight and player light](#player-sight-and-player-light) for more information. |
 
 ### Data file
 
-This plugin relies on a data file `MapsLighting.json`. You will have to 
-create it and add it to the `data` directory of your project (where are located the RMMZ JSON data files).
-
-> You can change the name of the data file with the plugin parameter `Data file (MapLighting)`. For convenience this documentation uses the `MapsLighting.json` name.
-
-> If you are not familiar to JSON structure let's have a look to
-> [JSON data structure](../Miscellaneous/JSON-data-structure)
-
-
-That data file contains a list (array) of objects representing a room 
-definition.
-
-```js
-[ // starts the list
-    {  // starts definition of MapLighting with ID 1
-        "mapId": 3,
-        "playerLight": { // LightSource that follows the player
-            "name": "",
-            "shape": "circle", 
-            "width": 6, 
-            "height": 6, 
-            "color": [100, 100, 255, 0.3], 
-            "switch": 4 
-        },
-        "playerSight" : 6, // radius where the map is enlighted around the player
-        "global": [ // LightSteps for map global lighting
-            { "time": [6, 30], "color": [5, 0, 20, 0.8] },
-            { "time": [8, 0], "color": [168, 168, 120, 0.5] },
-            { "time": [9, 30], "color": [255, 255, 255, 0] },
-            { "time": [18, 30], "color": [255, 255, 255, 0] },
-            { "time": [20, 30], "color": [120, 120, 168, 0.5] },
-            { "time": [22, 0], "color": [5, 0, 20, 0.8] }
-        ],
-        "areas": [ // AreaLightings for various map areas
-            { 
-                "areaName": "PlayerRoom",
-                "steps": [ // LightSteps for area
-                    { "time": [6, 30], "color": [5, 0, 20, 0.8] },
-                    { "time": [8, 0], "color": [168, 168, 120, 0.5] },
-                    { "time": [9, 30], "color": [255, 255, 255, 0] },
-                    { "time": [18, 30], "color": [255, 255, 255, 0] },
-                    { "time": [20, 30], "color": [120, 120, 168, 0.5] },
-                    { "time": [22, 0], "color": [5, 0, 20, 0.8] }
-                ]
-            }
-        ],
-        "LightSources": [ // LightDrops in the map that enlight it
-            { 
-                "name": "LavaPit", 
-                "x" : 3, "y": 5, 
-                "shape": "rectangle", 
-                "width": 9, "height": 7, 
-                "color": [255, 255, 200, 1], 
-                "switch": 2 
-            }
-        ],
-        "highLights": [ // LightDrops in the map that color it
-            { 
-                "name": "FirePlace", 
-                "x" : 6, "y": 6, 
-                "shape": "circle", 
-                "width": 2, "height": 2, 
-                "color": [0, 255, 255, 0.4], 
-                "switch": 1 
-            }
-        ]
-    }, // ends definition of MapLighting with ID 1
-    // other DATA goes there
-] // ends the list
-```
-
-#### Data file objects
-
-##### MapLighting
-
-Defines the lighting in a map. The lighting includes global light, area light, player light and sight, light sources et highlights.
-
-It has the following properties :
-
-| Property | Type | Description | Exemple values |
-| - | - | - | - |
-| `mapId` | _Number_ | The ID of the map this MapLighting is defined for.  | `"mapId": 3` |
-| `playerLight` | _[LightDrop](#lightdrop)_ | The light configuration aroud the player to simulate a torch or a lighting device.  | `"playerLight": {...}` |
-| `playerSight` | _Number_ | The sight of vision of the player. Creates a circle around the player where the map is enlighted.   | `"playerSight": 6` |
-| `global` | _[LightStep](#lightstep)[]_ | The list of [LightSteps](#lightstep) that defines the global lighting of the map | `"global": [{...}, {...}, ...]` |
-| `areas` | _[AreaLighting](#arealighting)[]_ | The list of [AreaLightings](#arealighting) that defines the lighting of an area of the map | `"areas": [{...}, {...}, ...]` |
-| `lightSources` | _[LightDrop](#lightdrop)[]_ | The list of [LightDrops](#lightdrop) that are scattered aroud the map and enlightens it. | `"lightSources": [{...}, {...}, ...]` |
-| `highlights` | _[LightDrop](#lightdrop)[]_ | The list of [LightDrops](#lightdrop) that are scattered aroud the map and drop colored lights. | `"areas": [{...}, {...}, ...]` |
-
-##### Color
-
-The color is represented by an array of four values : `red`, `green`, `blue` and `alpha`.
-
-ie :
-```js
-[255, 200, 168, 0.5]
-// this is a color with the values : 
-// red : 255, green : 200, blue : 168, alpha (opacity) : 0.5
-```
-
-##### Time
-
-The time is represented by an array of two values : `hours` and `minutes`.
-
-ie :
-```js
-[8, 30] // 08:30 (AM) 
-[16, 15] // 16:15 or 04:15 PM
-```
-
-##### LightDrop
-
-Defines a light source, an hightlight or the player light. The LightDrop objects are colored lights that are droped on the map and have a particular frame. They blend with the global or area lighting.
-
-It have the following properties :
-
-| Property | Type | Description | Exemple values |
-| - | - | - | - |
-| `name` | _String_ | The name of the light source.  | `"name": "ThroneRoomNorthEastTorch"` |
-| `x` | _Number_ | The X coordinate of the LightDrop.  | `"x": 3` |
-| `y` | _Number_ | The Y coordinate of the LightDrop.  | `"y": 5` |
-| `shape` | _String_ | The shape of the light source (accepts `"rectangle"` or `"circle"`).  | `"shape": "circle"` |
-| `width` | _Number_ | The width (or diameter) of the LightDrop.  | `"width": 2` |
-| `height` | _Number_ | The height of the LightDrop (ignored is `"shape": "circle"`).  | `"height": 3` |
-| `color` | _[Color](#color)_ | The color of the LightDrop. Due to the blend method the color have very low impact. | `"height": 3` |
-| `switch` | _Number_ | The ID of the switch that will be used to define if the light source or hightlight is on (ON when swtich is ON).  | `"switch": 10` |
-
-> In the case of player lights the `name` property of the LightDrop is unused, you can set it to
-> empty (`"name": ""`), null (`"name": null`) or even not define it at all.
-
-##### AreaLighting
-
-An area lighting is a list of [LighSteps](#lightstep) that defines an area's 
-lighting.
-
-It can be used to define a closed room in the map that has its own lighing pattern.
-
-It have the following properties :
-
-| Property | Type | Description | Exemple values |
-| - | - | - | - |
-| `areaName` | _String_ | The name of the target [areas](Kuchulem-Areas).  | `"areaName": "GlowingMushroomsCave"` |
-| `steps` | _[LightStep](#lightstep)[]_ | The [LightSteps](#lightstep) for this particular area.  | `"steps": "[{...}, {...}, ...]"` |
-
-##### LightStep
-
-Defines the lighting for the whole map (global) or for an [area](Kuchulem_Areas) at a given time.
-
-Light steps depends on a time of the day, they will cycle every day.
-
-| Property | Type | Description | Exemple values |
-| - | - | - | - |
-| `time` | _[Time](#time)_ | The in-game time for that light step.  | `"time": [9, 45]` |
-| `color` | _[Color](#color)_ | The light color for that light step.  | `"color": [5, 0, 20, 0.4]` |
+This plugin does not rely on a data file.
 
 ## Usage
 
 This plugins is mainly a configuration of lightings for each maps. The 
-configuration is provided by the [data file](#data-file).
+configuration is provided by the [plugin parameters](#plugin-parameters) and by
+commands on events..
 
 There are seveal mechanics implemented in the map lighting :
 - Global lighting
-- Areas lighting
 - Light sources
-- Highlights
 - Player sight
 - Player light
 
-### Light cycle
+### light cycle
 
-Global lighting and area lighting are managed by a lighting cycle through an 
-in-game day. The in-game time is managed by the [Game-Time plugin](Kuchulem-Game-Time).
+Global lighting is managed by a lighting cycle through an in-game day. The 
+in-game time is managed by the [Game-Time plugin](Kuchulem-Game-Time).
 
 This is made through [light steps](#lightstep) that defines the global (or area) light color at a precise time.
 
@@ -252,27 +180,20 @@ graph TD;
     F -- Day + 1 --> A;
 ```
 
-### Global lighting and Area lighting
+### Global lighting
 
-Global lighting defines the whole map lighting cycle. Everywhere on the map where no area lighting is defined this is the global lighting that will apply.
+Global lighting defines the whole map lighting cycle. Everywhere on the map 
+when their is not light source, this is the global lighting that will apply.
 
-It is defined by the `global` property of a [MapLighting](#maplighting) entry of the [data file](#data-file). Consider it as the default lighting of the map.
+It is defined by the [`Default global lighting (defaultLighting)`](#plugin-parameters) parameter of the plugin. It can be overriden by the [`Set global lighting`](#commands) command in any map.
 
-Areas lighting works as global lighting but restricted to an area defined throught the [Kuchulem Area](Kuchulem-Area) plugin. Only the tiles, event and players present in the area perimeter will receive this lighting.
+Consider it as the default lighting of the map that can create a day/night cycle.
 
-If lighting is defined globally and for the area, the area lighting replaces the global lighting on the area's surface.
+### Light sources
 
-### Light sources and highlights
+Light sources will lighten the map on their range. They come with an highlight that will draw a colored hollow on the map.
 
-Light sources will lighten the map on their range. Due to their blending mode
-Their colors have a very low impact on the map.
-
-On the other hand, highlights will draw a colored hollow on the map.
-
-Both are defined by [LightDrops](#lightdrop) and can be combined to create 
-interesting light effects.
-
-ie : set a light source around a torch and add a redish tone at the same location.
+It is defined by [Player sight](#player-sight-and-player-light) and [player lights](#player-sight-and-player-light) and by the [`Set light source`](#commands) command.
 
 ### Player sight and player light
 
@@ -282,19 +203,23 @@ area, witch is ideal to simulate night vision.
 If the player is an [area](Kuchulem-Areas), it's sight will be circumscribed to
 the area surface.
 
-Player light is a [LightDrop](#lightdrop) that will act as a combination of [light source and hightlight](#light-sources-and-highlights) that will follow the player.
+Player light is a [light source](#light-sources) that will change the player 
+sight and display a colored light around the player.
 
-### lightDrops and areas
-
-The [LightDrop](#lightdrop) object is used to define light sources but also highlights and
-player lights.
-
-If a LightDrop (wether a light source, highlight or player light) is positionned inside and area it will be circonscripted to that area.
+Both will follow the player as he moves and both are croped by areas 
+boundaries if the player is inside an [area](Kuchulem-Areas).
 
 ### Commands
 
-This plugin does not provide any command
+This plugin does not provide a list of command to configure lighting for a 
+specific map.
+
+| Command | Arguments | Description |
+| - | - | - |
+| `Set global lighting (setGlobalLighting)` | _[struct&lt;lightingStep&gt;](#lightingstep-structure)[]_ | Sets the global lighting for the current map. |
+| `Set light source (setLightSource)` | _[struct&lt;lightSource&gt;](#lightsource-structure)_ | Sets a light source on the current event. The light source will be centered on the event and follow it. |
+| `Set player sight (setPlayerSight)` | _[struct&lt;playerSight&gt;](#playerSight-structure)[]_ | Sets the player light radius and brightness for that map. |
 
 ### Scripting
 
-Unless for contributing there is no API for the plugin.
+There is no API for the plugin.

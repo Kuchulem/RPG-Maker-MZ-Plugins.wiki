@@ -35,7 +35,7 @@ This plugins requires the following plugins :
 > manager of the editor. The parameters are set only once, when the plugin is 
 > included, and can be used all along the execution of the game.
 
-This plugin has no parameter :
+This plugin has no parameter.
 
 ### Data file
 
@@ -51,42 +51,11 @@ default speaker.
 
 | Command | Arguments | Description |
 | - | - | - |
-| `Set NPC as speaker` | - | For all the following messages set in the current event the event's associated NPC's face and name will be used instead of those configured in the message. |
+| `Set attached NPC as speaker` | - | For all the following messages set in the current event the event's associated NPC's face and name will be used instead of those configured in the message. |
+| `Set an NPC as speaker` | `NPC ID (npcId)` _number_ | For all the following messages set in the current event, the NPC with `npcId` ID face and name will be used instead of those configured in the message. |
+| `Set actor as speaker` | `Actor (actorId)` _actor (number)_ | For all the following messages set in the current event, the actor with `actorId` ID face and name will be used instead of those configured in the message. |
 | `Reset the speaker` | - | Undoes the `Set NPC as speaker` command. All following messages will display as they are initialy configure. |
 
 ### Scripting
 
-This plugin does not provide any scripting utilities appart from the 
-`Game_Event` class that is overloaded with three methods.
-
-#### `Game_Event` Methods
-
-| Method | Return Type | Arguments | Description | Exemple |
-| - | - | - | - | - |
-| `isNpcSpeaker()` | _boolean_ | - | Returns true if the NPC is the speaker (`Set NPC as speaker` has bee called). | `const isSpeaker = event.isNpcSpeaker()` |
-| `setNpcSpeaker()` | _void_ | - | Sets the NPC as speaker. | `event.setNpcSpeaker()` |
-| `resetNpcSpeaker()` | _void_ | - | Unsets the NPC as speaker. | `event.resetNpcSpeaker()` |
-
-#### Examples
-
-```js
-// Plugin
-(() => {
-
-   function isEventNpcSpeaker(eventId) {
-      const event = $gameMap.event(eventId);
-      return event.isNpcSpeaker();
-   }
-
-   function setEventNpcSpeaker(eventId) {
-      const event = $gameMap.event(eventId);
-      event.setNpcSpeaker();
-   }
-
-   function resetEventNpcSpeaker(eventId) {
-      const event = $gameMap.event(eventId);
-      event.resetNpcSpeaker();
-   }
-});
-
-```
+This plugin does not provide any scripting utilities.
