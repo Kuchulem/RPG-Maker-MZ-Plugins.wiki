@@ -121,6 +121,8 @@ their commands.
 | - | - | - |
 | `Define NPC (defineNpc)` | `NPC ID (npcId)` (_Number_) | Associates an NPC to the current event |
 | `Define Npc Event (defineNpcEvent)` | `NPC ID (npcId)` (_Number_), `Event ID (eventId)` (_Number_) | Associates an NPC the event with ID `Event ID (eventId)` |
+| `Undefine NPC (undefineNpc)` | - | Dissociates the NPC from the current event |
+| `Undefine Npc Event (undefineNpcEvent)` | `Event ID (eventId)` (_Number_) | Dissociates the NPC from the event with ID `Event ID (eventId)` |
 | `Change NPC appearence (changeNpcAppearence)` | `NPC ID (npcId)` (_Number_), `Character sprite name (characterName)` (_String_), `Character Index (characterIndex)` (_Number_), `Face sprite name (faceName)` (_String_), `Face Index (faceIndex)` (_Number_) | Changes the NPC with ID `NPC ID (npcId)` apearence. |
 
 ### Scripting
