@@ -40,7 +40,7 @@ As of now the following plugins are developped and documented :
 | Plugin name | Description | Wiki page |
 | - | - | - |
 | **Kuchulem_Areas** | Define areas in maps to be used in other plugins | [Kuchulem-Areas](Kuchulem-Areas) |
-| **Kuchulem_Array_Extensions** | Adds methods to the javascript `Array` prototype. | [Kuchulem-Array-Extensions](Kuchulem-Array-Extensions) |
+| **Kuchulem_ArrayExtensions** | Adds methods to the javascript `Array` prototype. | [Kuchulem-Array-Extensions](Kuchulem-Array-Extensions) |
 | **Kuchulem_Base** | Bas plugin for all other plugins. Provides static methods to manage game objects. | [Kuchulem-Base](Kuchulem-Base) |
 | **Kuchulem_Convos** | Adds commands to automaticaly set face and name for event messages | [Kuchulem-Convos](Kuchulem-Convos) |
 | **Kuchulem_Events** | A javascript event manager that dispatches events on RPG Maker's game objects specific executions | [Kuchulem-Events](Kuchulem-Events) |
@@ -74,3 +74,12 @@ As of now the following topics are covered :
 | Topic | Description | Wiki page |
 | - | - | - |
 | *Coming soon* | - | - |
+
+# Project Milestones
+
+| Milestone | Target version | Plugins | Wiki | Latest version |
+| - | - | - | - | - |
+| First version | 1.0.0 | [Kuchulem_Areas](Kuchulem-Areas), [Kuchulem_ArrayExtensions](Kuchulem-Array-Extensions), [Kuchulem_Base](Kuchulem-Base), [Kuchulem_Convos](Kuchulem-Convos), [Kuchulem_Events](Kuchulem-Events), [Kuchulem_GameTime](Kuchulem-Game-Time), [Kuchulem_MapLighting](Kuchulem-Map-Lighting), [Kuchulem_Npcs](Kuchulem-Npcs) | Home page, sidebar, footer, plugins and JSON data structure | [1.0.0-beta.2](https://github.com/Kuchulem/RPG-Maker-MZ-Plugins/releases/tag/1.0.0-beta.2) |
+| Enhanced messages and localization | 1.1.0 | Kuchulem_Messages, Kuchulem_i18n | Message and i18n plugins, fundamentals about arrays and prototypes | - |
+| Quest system | 1.2.0 | Kuchulem_Quests | Quests, RPG Maker games architecture and prototype writing | - |
+| ? | 1.3.0 | ? | ? | - |
