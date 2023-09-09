@@ -1,1 +1,76 @@
-Welcome to the RPG-Maker-MZ-Plugins wiki!
+# Summary
+> [Welcome](#welcome)
+>
+> [Plugins](#plugins)
+>
+> [Javascript fundamentals](#javascript-fundamentals)
+>
+> [RPG Maker MZ scripting](#rpg-maker-mz-scripting)
+
+# Welcome
+
+Welcome on Kuchulem's RPG Maker MZ plugins WIKI.
+
+## What will you find ?
+
+You should find here infos to use the [plugins](#plugins) developed by
+Kuchulem, some [javascript fundamentals](#javascript-fundamentals) to help you
+write code and eventually about
+[RPG Maker MZ scripting](#rpg-maker-mz-scripting).
+
+Feel free to use this wiki as you wish.
+The different sections listed bellow can be found in the sidebar on the right.
+
+## How to report mistakes or errors ?
+
+Those pages may contain typos, mistakes or wring information. If you find
+somthing that does'nt look good to you use the repository
+[issue traker](https://github.com/Kuchulem/RPG-Maker-MZ-Plugins/issues).
+
+You can create a new issue with the `documentation` label. Be sure to explain
+clearly what is wrong so I can fix everything.
+
+# Plugins
+
+This section of the wiki contains information on the repositories plugins 
+usage.
+
+As of now the following plugins are developped and documented :
+
+| Plugin name | Description | Wiki page |
+| - | - | - |
+| **Kuchulem_Areas** | Define areas in maps to be used in other plugins | [Kuchulem-Areas](Kuchulem-Areas) |
+| **Kuchulem_Array_Extensions** | Adds methods to the javascript `Array` prototype. | [Kuchulem-Array-Extensions](Kuchulem-Array-Extensions) |
+| **Kuchulem_Base** | Bas plugin for all other plugins. Provides static methods to manage game objects. | [Kuchulem-Base](Kuchulem-Base) |
+| **Kuchulem_Convos** | Adds commands to automaticaly set face and name for event messages | [Kuchulem-Convos](Kuchulem-Convos) |
+| **Kuchulem_Events** | A javascript event manager that dispatches events on RPG Maker's game objects specific executions | [Kuchulem-Events](Kuchulem-Events) |
+| **Kuchulem_GameTime** | Adds game time mechanics and a clock above the screen. Manages days and time. | [Kuchulem-Game-Time](Kuchulem-Game-Time) |
+| **Kuchulem_MapLighting** | Manages lighting in maps to display a light cycle (day/night for example), light sources and player night vision | [Kuchulem-Map-Lighting](Kuchulem-Map-Lighting) |
+| **Kuchulem_Npcs** | Create a NPC list and commands to associate them to events | [Kuchulem-Npcs](Kuchulem-Npcs) |
+
+This list will grow as plugins will be added.
+
+# Javascript fundamentals
+
+In this section you will find some tips and information about javascript.
+
+It's not a course on the language nor it will make developers on you. But it
+will allow you to understand some specificities about the language.
+
+For now the following topics are covered :
+
+| Topic | Description | Wiki page |
+| - | - | - |
+| JSON data structure | How is structured a JSON file | [JSON-data-structure](JSON-data-structure) |
+
+# RPG Maker MZ scripting
+
+This section will provide information and tips about scripting in RPG Maker MZ
+and some explainations about the architecture of the games you will create with
+that tool.
+
+As of now the following topics are covered :
+
+| Topic | Description | Wiki page |
+| - | - | - |
+| *Coming soon* | - | - |
