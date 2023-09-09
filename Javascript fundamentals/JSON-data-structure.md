@@ -1,6 +1,6 @@
 Files located in the `data` directory of your project are JSON files containing data.
 
-> JSON stands for `J`ava`S`cript `O`bject `N`otation. It is a lightweight and easy to read data structure that can be easly parsed in javascript and many other languages tobe converted in objects, dictionnaries or hashtables.   
+> JSON stands for **J**ava**s**cript **O**bject **N**otation. It is a lightweight and easy to read data structure that can be easly parsed in javascript and many other languages tobe converted in objects, dictionnaries or hashtables.   
 
 Most of RPG Maker MZ data files are __array__ JSON files: they start with `[` and end 
 with `]`.
@@ -18,7 +18,7 @@ separated by a coma (`,`). ie:
 Each element for this JSON file is an object definition. It starts with `{`
 and ends with `}`. Its is also composed of key / value pairs in the form
 `"key": "value"` separated with a coma (`,`). An `object` is the description 
-of an a real life (or in-game) structure with properties (`keys`) and 
+of a real life (or in-game) structure with properties (`keys`) and 
 associated values (`values`).
 
 The key is __always__ a string delimited by `"`, it is separated from value it holds by a `:`.
