@@ -1,11 +1,11 @@
 # Summary
-> [[Welcome|welcome]]
+> [Welcome](#welcome)
 >
-> [[Plugins|plugins]]
+> [Plugins](#plugins)
 >
-> [[Javascript fundamentals|javascript-fundamentals]]
+> [Javascript fundamentals](#javascript-fundamentals)
 >
-> [[RPG Maker MZ scripting|rpg-maker-mz-scripting]]
+> [RPG Maker MZ scripting](#rpg-maker-mz-scripting)
 
 # Welcome
 
@@ -13,10 +13,10 @@ Welcome on Kuchulem's RPG Maker MZ plugins WIKI.
 
 ## What will you find ?
 
-You should find here information on how to use the [[plugins|plugins]] 
+You should find here information on how to use the [plugins](#plugins) 
 developed in this repository, some
-[[javascript fundamentals|javascript-fundamentals]] to help you write code and
-eventually about [[RPG Maker MZ scripting|rpg-maker-mz-scripting]].
+[javascript fundamentals](#javascript-fundamentals) to help you write code and
+eventually about [RPG Maker MZ scripting](#rpg-maker-mz-scripting).
 
 Feel free to use this wiki as you wish.
 The different sections listed bellow can be found in the sidebar on the right.
@@ -39,7 +39,7 @@ As of now the following plugins are developped and documented :
 
 | Plugin name | Description | Wiki page |
 | - | - | - |
-| **Kuchulem_Areas** | Define areas in maps to be used in other plugins | [Kuchulem-Areas](Kuchulem-Areas) |
+| **Kuchulem_Areas** | Define areas in maps to be used in other plugins | [[Kuchulem-Areas|Kuchulem-Areas]] |
 | **Kuchulem_Array_Extensions** | Adds methods to the javascript `Array` prototype. | [Kuchulem-Array-Extensions](Kuchulem-Array-Extensions) |
 | **Kuchulem_Base** | Bas plugin for all other plugins. Provides static methods to manage game objects. | [Kuchulem-Base](Kuchulem-Base) |
 | **Kuchulem_Convos** | Adds commands to automaticaly set face and name for event messages | [Kuchulem-Convos](Kuchulem-Convos) |
