@@ -12,5 +12,5 @@ Plugins
  - [NPCs](Kuchulem-Npcs)
 
 ---
-Miscellaneous
+Javascript fundamentals
  - [JSON data structure](JSON-data-structure)
