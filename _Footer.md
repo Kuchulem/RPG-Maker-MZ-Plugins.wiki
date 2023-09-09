@@ -1,5 +1,6 @@
 Kuchulem's RPG Maker MZ plugins
+----
+- [Wiki home](home)
+- [Report an issue](https://github.com/Kuchulem/RPG-Maker-MZ-Plugins/issues)
 
-| | | |
-| :- | :-: | -: |
-| [Wiki home](home) | [Report an issue](https://github.com/Kuchulem/RPG-Maker-MZ-Plugins/issues) | By [Kuchulem](https://github.com/Kuchulem)
+Code and Wiki by [Kuchulem](https://github.com/Kuchulem)
