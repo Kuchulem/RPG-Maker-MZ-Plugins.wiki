@@ -6,6 +6,8 @@
 > [Javascript fundamentals](#javascript-fundamentals)
 >
 > [RPG Maker MZ scripting](#rpg-maker-mz-scripting)
+>
+> [Project Milestones](#project-milestones)
 
 # Welcome
 
