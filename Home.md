@@ -1,11 +1,11 @@
 # Summary
-> [Welcome](#welcome)
+> [[Welcome|welcome]]
 >
-> [Plugins](#plugins)
+> [[Plugins|plugins]]
 >
-> [Javascript fundamentals](#javascript-fundamentals)
+> [[Javascript fundamentals|javascript-fundamentals]]
 >
-> [RPG Maker MZ scripting](#rpg-maker-mz-scripting)
+> [[RPG Maker MZ scripting|rpg-maker-mz-scripting]]
 
 # Welcome
 
@@ -13,18 +13,18 @@ Welcome on Kuchulem's RPG Maker MZ plugins WIKI.
 
 ## What will you find ?
 
-You should find here infos to use the [plugins](#plugins) developed by
-Kuchulem, some [javascript fundamentals](#javascript-fundamentals) to help you
-write code and eventually about
-[RPG Maker MZ scripting](#rpg-maker-mz-scripting).
+You should find here information on how to use the [[plugins|plugins]] 
+developed in this repository, some
+[[javascript fundamentals|javascript-fundamentals]] to help you write code and
+eventually about [[RPG Maker MZ scripting|rpg-maker-mz-scripting]].
 
 Feel free to use this wiki as you wish.
 The different sections listed bellow can be found in the sidebar on the right.
 
 ## How to report mistakes or errors ?
 
-Those pages may contain typos, mistakes or wring information. If you find
-somthing that does'nt look good to you use the repository
+Those pages may contain typos, mistakes or wrong information. If you find
+something that does'nt look good, use the repository
 [issue traker](https://github.com/Kuchulem/RPG-Maker-MZ-Plugins/issues).
 
 You can create a new issue with the `documentation` label. Be sure to explain
