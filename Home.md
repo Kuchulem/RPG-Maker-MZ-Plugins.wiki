@@ -7,6 +7,8 @@
 >
 > [RPG Maker MZ scripting](#rpg-maker-mz-scripting)
 >
+> [Licensing and copyright](#licensing-and-copyright)
+>
 > [Project Milestones](#project-milestones)
 
 # Welcome
@@ -76,6 +78,33 @@ As of now the following topics are covered :
 | Topic | Description | Wiki page |
 | - | - | - |
 | *Coming soon* | - | - |
+
+# Licensing and copyright
+
+These plugins are destributed under the [MIT licence](https://www.wikipedia.org/wiki/MIT_License).
+
+> The MIT licence is very simple if you wish to share your work without much restriction like I do.
+
+This licence permits the user tu use the plugins in any way he needs and for any purpose, even commercial.
+You may use it for any kind of game weither you keep it for you, give it for free, open source it or sell it as AAA game (good luck).
+You only have to mention the copyright.
+
+The only restrictions are on the warranty : I distribute the plugins without any warranty, if you have any problem while using my work, it actually is sad but your problem.
+
+> Don't worry, If you encounter any problem I'll consider it and try to fix it, or accept any fix I feel usefull.
+
+What is permitted:
+- Commercial use
+- Modification
+- Distribution
+- Private use
+
+What is limited:
+- No warranty
+- No liability
+
+What you have to do:
+- Include the copyright and licence
 
 # Project Milestones
 
