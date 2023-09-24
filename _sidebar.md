@@ -9,6 +9,7 @@ Plugins
  - [Events](Kuchulem-Events)
  - [Game time](Kuchulem-Game-Time)
  - [Map lighting](Kuchulem-Map-Lighting)
+ - [Messages](Kuchulem-Messages)
  - [NPCs](Kuchulem-Npcs)
 
 ---

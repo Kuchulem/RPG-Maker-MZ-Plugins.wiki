@@ -50,6 +50,7 @@ As of now the following plugins are developped and documented :
 | **Kuchulem_Events** | A javascript event manager that dispatches events on RPG Maker's game objects specific executions | [Kuchulem-Events](Kuchulem-Events) |
 | **Kuchulem_GameTime** | Adds game time mechanics and a clock above the screen. Manages days and time. | [Kuchulem-Game-Time](Kuchulem-Game-Time) |
 | **Kuchulem_MapLighting** | Manages lighting in maps to display a light cycle (day/night for example), light sources and player night vision | [Kuchulem-Map-Lighting](Kuchulem-Map-Lighting) |
+| **Kuchulem_Messages** | Adds the possibility to add control caracters and strings to message. | [Kuchulem-Messages](Kuchulem-Messages) |
 | **Kuchulem_Npcs** | Create a NPC list and commands to associate them to events | [Kuchulem-Npcs](Kuchulem-Npcs) |
 
 This list will grow as plugins will be added.
@@ -111,6 +112,6 @@ What you have to do:
 | Milestone | Target version | Plugins | Wiki | Latest version |
 | - | - | - | - | - |
 | First version | 1.0.0 | [Kuchulem_Areas](Kuchulem-Areas), [Kuchulem_ArrayExtensions](Kuchulem-Array-Extensions), [Kuchulem_Base](Kuchulem-Base), [Kuchulem_Convos](Kuchulem-Convos), [Kuchulem_Events](Kuchulem-Events), [Kuchulem_GameTime](Kuchulem-Game-Time), [Kuchulem_MapLighting](Kuchulem-Map-Lighting), [Kuchulem_Npcs](Kuchulem-Npcs) | Home page, sidebar, footer, plugins and JSON data structure | [1.0.0-beta.2](https://github.com/Kuchulem/RPG-Maker-MZ-Plugins/releases/tag/1.0.0-beta.2) |
-| Enhanced messages and localization | 1.1.0 | Kuchulem_Messages, Kuchulem_i18n | Message and i18n plugins, fundamentals about arrays and prototypes | - |
+| Enhanced messages and localization | 1.1.0 | [Kuchulem_Messages](Kuchulem-Messages), Kuchulem_i18n | Message and i18n plugins, fundamentals about arrays and prototypes | - |
 | Quest system | 1.2.0 | Kuchulem_Quests | Quests, RPG Maker games architecture and prototype writing | - |
 | ? | 1.3.0 | ? | ? | - |
