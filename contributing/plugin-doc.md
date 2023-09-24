@@ -73,10 +73,23 @@ definition.
 
 ## Usage
 
-### Commands
+### Editor
+
+#### Commands
 
 | Command | Arguments | Description |
 | - | - | - |
+
+#### Control caracters and strings
+
+Control caracters and control strings are added in messages to be replaced by
+a value provided by the plugin.
+
+> With the [Kuchulem_Messages](Kuchulem-messages) plugin it is possible to 
+> register custom caracters or strings for plugins.
+
+| Control | Parameter | Description | Example |
+| - | - | - | - |
 
 ### Scripting
 

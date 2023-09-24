@@ -209,9 +209,11 @@ sight and display a colored light around the player.
 Both will follow the player as he moves and both are croped by areas 
 boundaries if the player is inside an [area](Kuchulem-Areas).
 
-### Commands
+### Edtior
 
-This plugin does not provide a list of command to configure lighting for a 
+#### Commands
+
+This plugin provides a list of command to configure lighting for a 
 specific map.
 
 | Command | Arguments | Description |
@@ -219,6 +221,16 @@ specific map.
 | `Set global lighting (setGlobalLighting)` | _[struct&lt;lightingStep&gt;](#lightingstep-structure)[]_ | Sets the global lighting for the current map. |
 | `Set light source (setLightSource)` | _[struct&lt;lightSource&gt;](#lightsource-structure)_ | Sets a light source on the current event. The light source will be centered on the event and follow it. |
 | `Set player sight (setPlayerSight)` | _[struct&lt;playerSight&gt;](#playerSight-structure)[]_ | Sets the player light radius and brightness for that map. |
+
+#### Control caracters and strings
+
+Control caracters and control strings are added in messages to be replaced by
+a value provided by the plugin.
+
+> With the [Kuchulem_Messages](Kuchulem-messages) plugin it is possible to 
+> register custom caracters or strings for plugins.
+
+There is no control caracter nor string for this plugin.
 
 ### Scripting
 

@@ -115,7 +115,9 @@ configured in the editor.
 Other plugins can rely on this NPC/event association to adapt the behaviour of
 their commands.
 
-### Commands
+### Editor
+
+#### Commands
 
 | Command | Arguments | Description |
 | - | - | - |
@@ -124,6 +126,18 @@ their commands.
 | `Undefine NPC (undefineNpc)` | - | Dissociates the NPC from the current event |
 | `Undefine Npc Event (undefineNpcEvent)` | `Event ID (eventId)` (_Number_) | Dissociates the NPC from the event with ID `Event ID (eventId)` |
 | `Change NPC appearence (changeNpcAppearence)` | `NPC ID (npcId)` (_Number_), `Character sprite name (characterName)` (_String_), `Character Index (characterIndex)` (_Number_), `Face sprite name (faceName)` (_String_), `Face Index (faceIndex)` (_Number_) | Changes the NPC with ID `NPC ID (npcId)` apearence. |
+
+#### Control caracters and strings
+
+Control caracters and control strings are added in messages to be replaced by
+a value provided by the plugin.
+
+> With the [Kuchulem_Messages](Kuchulem-messages) plugin it is possible to 
+> register custom caracters or strings for plugins.
+
+| Control | Parameter | Description | Example |
+| - | - | - | - |
+| `\Npc{info}[id]` | `info` : the NPC info to get, `id` : the id of the NPC | Displays an info about the NPC. the `info` parameter can be : first name : `firstName`, last name : `lastName` or full name : `fullName`. To get the info in upper case write the `info` parameter in upper case ie: `FIRSTNAME`. | `Hello, I'm \Npc{fullName}[1], a visitor in wonderland.` displays `Hello, I'm Alice Liddell, a visitor in wonderland.` |
 
 ### Scripting
 

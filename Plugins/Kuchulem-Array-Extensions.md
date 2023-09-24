@@ -43,9 +43,21 @@ This plugins does not use any data file.
 
 ## Usage
 
-### Commands
+### Editor
 
-This plugin has no command
+#### Commands
+
+There is no command for this plugin.
+
+#### Control caracters and strings
+
+Control caracters and control strings are added in messages to be replaced by
+a value provided by the plugin.
+
+> With the [Kuchulem_Messages](Kuchulem-messages) plugin it is possible to 
+> register custom caracters or strings for plugins.
+
+There is no control carater nor string for this plugin
 
 ### Scripting
 

@@ -49,7 +49,9 @@ This plugin does not use a data file.
 
 ## Usage
 
-### Commands
+### Editor
+
+#### Commands
 
 | Command | Arguments | Description |
 | - | - | - |
@@ -62,6 +64,19 @@ This plugin does not use a data file.
 | `addMinutes` | `Number of minutes (nbMinutes)` (_Number_) | Will add nbMinutes to the minutes for the in-game time. Can add a negative number of minutes to descrease the time. If the minutes drops bellow 0 or rise above 59, the hours will change accordingly. |
 | `addHours` | `Number of hours (nbHours)` (_Number_) | Will add nbHours to the hours for the in-game time. Can add a negative number of hours to descrease the time. If the hours drops bellow 0 or rise above 23, the days will change accordingly. (Days bellow 1 will be set to 1, see `setDays` command) |
 | `addDays` | `Number of days (nbDays)` (_Number_) | Will add nbDays to the days for the in-game time. Can add a negative number of days to descrease the time. If the days drops bellow 1 they will be set to 1, as days count can't be 0 or negative. |
+
+#### Control caracters and strings
+
+Control caracters and control strings are added in messages to be replaced by
+a value provided by the plugin.
+
+> With the [Kuchulem_Messages](Kuchulem-messages) plugin it is possible to 
+> register custom caracters or strings for plugins.
+
+| Control | Parameter | Description | Example |
+| - | - | - | - |
+| `\Time` | - | Displays the in-game time using the display span | `It's \Time.` displays `It's 08:00` |
+| `RealTime` | - | Displays the in-game time without the display span | `It's \RealTime` displays `It's 08:03` |
 
 ### Scripting
 

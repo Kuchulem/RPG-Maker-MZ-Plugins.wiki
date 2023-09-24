@@ -47,7 +47,9 @@ In an event that is attached to an NPC (see [NPCs plugin](Kuchulem-Npcs)) use
 one of the two methods this plugin provides to set or unset the event's NPC as 
 default speaker.
 
-### Commands
+### Editor
+
+#### Commands
 
 | Command | Arguments | Description |
 | - | - | - |
@@ -55,6 +57,16 @@ default speaker.
 | `Set an NPC as speaker` | `NPC ID (npcId)` _number_ | For all the following messages set in the current event, the NPC with `npcId` ID face and name will be used instead of those configured in the message. |
 | `Set actor as speaker` | `Actor (actorId)` _actor (number)_ | For all the following messages set in the current event, the actor with `actorId` ID face and name will be used instead of those configured in the message. |
 | `Reset the speaker` | - | Undoes the `Set NPC as speaker` command. All following messages will display as they are initialy configure. |
+
+#### Control caracters and strings
+
+Control caracters and control strings are added in messages to be replaced by
+a value provided by the plugin.
+
+> With the [Kuchulem_Messages](Kuchulem-messages) plugin it is possible to 
+> register custom caracters or strings for plugins.
+
+There is no control carater nor string for this plugin
 
 ### Scripting
 
