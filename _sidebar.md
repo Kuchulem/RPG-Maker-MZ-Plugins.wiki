@@ -1,4 +1,4 @@
-[Home](Home.md)
+[Home](Home)
 
 ---
 Plugins
@@ -15,3 +15,4 @@ Plugins
 ---
 Javascript fundamentals
  - [JSON data structure](JSON-data-structure)
+ - [Javascript arrays](Javascript-arrays)
