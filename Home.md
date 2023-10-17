@@ -67,7 +67,7 @@ For now the following topics are covered :
 | Topic | Description | Wiki page |
 | - | - | - |
 | JSON data structure | How is structured a JSON file | [JSON-data-structure](JSON-data-structure) |
-
+| Javascript arrays | Presentation and usage of arrays in Javascript | [javascript-arrays](javascript-arrays) |
 # RPG Maker MZ scripting
 
 This section will provide information and tips about scripting in RPG Maker MZ
